@@ -21,10 +21,10 @@ jobs:
         run: nuget restore HooksBox.sln
 
       - name: Compile
-        run: msbuild HooksBox.sln /p:Configuration=Release /p:Platform=x64
+        run: msbuild HooksBox.sln /p:Configuration=Debug /p:Platform=x64
 
       - uses: actions/upload-artifact@v4
         with:
           name: Windows-Build
-          path: x64/Release/
+          path: x64/Debug/
           if-no-files-found: error
